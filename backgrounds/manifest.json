@@ -111,5 +111,12 @@
     "updatedAt": 1,
     "author": "Arthy",
     "textColor": "#021129"
+  },
+  "Qatar": {
+    "file": "Qatar.png",
+    "url": "https://cdn.jsdelivr.net/gh/JordanMRZ/prestart-backgrounds@main/backgrounds/Qatar.png",
+    "updatedAt": 1,
+    "author": "Arthy",
+    "textColor": "#FAE5EB"
   }
 }
