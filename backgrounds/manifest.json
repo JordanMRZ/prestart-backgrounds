@@ -118,5 +118,12 @@
     "updatedAt": 2,
     "author": "Arthy",
     "textColor": "#FBE9EF"
+  },
+  "Abu Dhabi": {
+    "file": "Abu_Dhabi.png",
+    "url": "https://cdn.jsdelivr.net/gh/JordanMRZ/prestart-backgrounds@main/backgrounds/Abu_Dhabi.png",
+    "updatedAt": 1,
+    "author": "Arthy",
+    "textColor": "#030705"
   }
 }
