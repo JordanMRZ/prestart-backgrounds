@@ -125,5 +125,12 @@
     "updatedAt": 1,
     "author": "Arthy",
     "textColor": "#030705"
+  },
+  "Bahrain": {
+    "file": "Bahrain.png",
+    "url": "https://cdn.jsdelivr.net/gh/JordanMRZ/prestart-backgrounds@main/backgrounds/Bahrain.png",
+    "updatedAt": 1,
+    "author": "Arthy",
+    "textColor": "#2A1418"
   }
 }
