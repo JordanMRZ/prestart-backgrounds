@@ -1,0 +1,11 @@
+{
+  "season": 2027,
+  "note": "La app solo usa este archivo cuando Jolpica no tiene una carrera por delante. La hora de Bahréin es provisional, 15:00 UTC, hasta que salga la hora oficial.",
+  "races": [
+    {
+      "name": "Bahrain",
+      "date": "2027-03-14",
+      "time": "15:00:00Z"
+    }
+  ]
+}
